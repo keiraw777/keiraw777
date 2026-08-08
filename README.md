@@ -15,7 +15,7 @@
 * 🌱 I enjoy building projects at the intersection of **software development, data, and machine learning**
 * 🍄 I have experience working with **classification models, healthcare data, and low-level programming**
 * 🕯️ I love transforming complex problems into organized, practical solutions
-* 📖 I am currently continuing to grow my skills in **machine learning and full-stack development**
+* 📖 I am currently continuing to grow my skills in machine learning and web development!
 
 ---
 
@@ -64,7 +64,7 @@
 
 ---
 
-## 🍄 featured projects !
+## 🍄 featured projects :)
 
 ### 🏡 Airbnb Price Category Classifier
 
