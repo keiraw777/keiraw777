@@ -36,13 +36,7 @@
 ## 🪴 tools
 
 <div align="center">
-
-![Git](https://img.shields.io/badge/Git-F2C6B4?style=flat-square\&logo=git\&logoColor=5C4B51)
-![GitHub](https://img.shields.io/badge/GitHub-E8B4BC?style=flat-square\&logo=github\&logoColor=5C4B51)
-![VS Code](https://img.shields.io/badge/VS_Code-C9DCEB?style=flat-square\&logo=visualstudiocode\&logoColor=5C4B51)
-![Jupyter](https://img.shields.io/badge/Jupyter-F3D9A4?style=flat-square\&logo=jupyter\&logoColor=5C4B51)
-![Epic Systems](https://img.shields.io/badge/Epic_Systems-DEC9E9?style=flat-square\&logoColor=5C4B51)
-![Excel](https://img.shields.io/badge/Excel-C6D8C0?style=flat-square\&logo=microsoftexcel\&logoColor=5C4B51)
+* Git, GitHub, VS Code, Jupyter Notebook, Epic Systems, Excel
 
 </div>
 
