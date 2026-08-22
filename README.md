@@ -22,31 +22,15 @@
 ## 🧺 languages
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-E8B4BC?style=flat-square\&logo=python\&logoColor=5C4B51)
-![C++](https://img.shields.io/badge/C++-C6D8C0?style=flat-square\&logo=cplusplus\&logoColor=5C4B51)
-![JavaScript](https://img.shields.io/badge/JavaScript-F3D9A4?style=flat-square\&logo=javascript\&logoColor=5C4B51)
-![TypeScript](https://img.shields.io/badge/TypeScript-C9DCEB?style=flat-square\&logo=typescript\&logoColor=5C4B51)
-![R](https://img.shields.io/badge/R-DEC9E9?style=flat-square\&logo=r\&logoColor=5C4B51)
-![HTML](https://img.shields.io/badge/HTML-F2C6B4?style=flat-square\&logo=html5\&logoColor=5C4B51)
-![CSS](https://img.shields.io/badge/CSS-CAD7EF?style=flat-square\&logo=css3\&logoColor=5C4B51)
-![MIPS Assembly](https://img.shields.io/badge/MIPS_Assembly-D8C3A5?style=flat-square\&logoColor=5C4B51)
-![SQL](https://img.shields.io/badge/SQL-B9D8C2?style=flat-square\&logo=postgresql\&logoColor=5C4B51)
-
+* Python, C++, JavaScript, TypeScript, R, HTML, CSS, MIPS Assembly, SQL
+  
 </div>
 
 ## 🌸 frameworks/libraries
 
 <div align="center">
-
-![NumPy](https://img.shields.io/badge/NumPy-C9DCEB?style=flat-square\&logo=numpy\&logoColor=5C4B51)
-![Pandas](https://img.shields.io/badge/Pandas-DEC9E9?style=flat-square\&logo=pandas\&logoColor=5C4B51)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F3D9A4?style=flat-square\&logo=scikitlearn\&logoColor=5C4B51)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-C6D8C0?style=flat-square\&logoColor=5C4B51)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-F2C6B4?style=flat-square\&logo=tensorflow\&logoColor=5C4B51)
-![Angular](https://img.shields.io/badge/Angular-E8B4BC?style=flat-square\&logo=angular\&logoColor=5C4B51)
-![Ionic](https://img.shields.io/badge/Ionic-CAD7EF?style=flat-square\&logo=ionic\&logoColor=5C4B51)
-
+* NumPy, Pandas, Scikit-learn, Matplotlib, TensorFlow, Angular, Ionic
+  
 </div>
 
 ## 🪴 tools
