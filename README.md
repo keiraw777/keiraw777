@@ -12,50 +12,38 @@
 
 ## 🐇 about me
 
-* 🌱 I enjoy building projects at the intersection of **software development, data, and machine learning**
-* 🍄 I have experience working with **classification models, healthcare data, and low-level programming**
-* 🕯️ I love transforming complex problems into organized, practical solutions
-* 📖 I am currently continuing to grow my skills in machine learning and web development!
+🌱 I enjoy building projects at the intersection of software development, data, and machine learning
+
+🕯️ I love transforming complex problems into organized, practical solutions
+
+📖 I am currently continuing to grow my skills in programming and problem solving!
 
 ---
 
 ## 🧺 languages
 
 <div align="center">
-* Python, C++, JavaScript, TypeScript, R, HTML, CSS, MIPS Assembly, SQL
+Python, C++, JavaScript, TypeScript, R, HTML, CSS, MIPS Assembly, SQL
   
 </div>
 
 ## 🌸 frameworks/libraries
 
 <div align="center">
-* NumPy, Pandas, Scikit-learn, Matplotlib, TensorFlow, Angular, Ionic
+NumPy, Pandas, Scikit-learn, Matplotlib, TensorFlow, Angular, Ionic
   
 </div>
 
 ## 🪴 tools
 
 <div align="center">
-* Git, GitHub, VS Code, Jupyter Notebook, Epic Systems, Excel
+Git, GitHub, VS Code, Jupyter Notebook, Epic Systems, Excel
 
 </div>
 
 ---
 
 ## 🍄 featured projects :)
-
-### 🏡 Airbnb Price Category Classifier
-
-**Python · Pandas · Scikit-learn · TensorFlow/Keras**
-
-Developed an end-to-end binary classification pipeline to predict whether Airbnb listings belong to high- or low-price categories using property, host, availability, and location features.
-
-* Cleaned and transformed data using imputation, one-hot encoding, feature selection, and standardization
-* Built and compared Logistic Regression and multi-layer neural network models
-* Evaluated model performance using accuracy and F1 score
-* Explored how preprocessing and model choice affected classification results
-
----
 
 ### 🌱 MIPS Sudoku Engine
 
@@ -68,7 +56,6 @@ Designed and implemented a complete 9×9 Sudoku game engine in MIPS assembly wit
 * Added move checking, board reset, hint generation, and conflict handling
 * Followed MIPS calling conventions and stack-management practices
 
----
 
 ### 🩺 Diabetes Readmission Prediction
 
@@ -82,6 +69,16 @@ Built a machine-learning pipeline using more than 100,000 patient records from t
 * Evaluated results using AUC, accuracy, and confusion matrices
 * Investigated class imbalance and the limitations of linear models in healthcare risk prediction
 
+### 🏡 Airbnb Price Category Classifier
+
+**Python · Pandas · Scikit-learn · TensorFlow/Keras**
+
+Developed an end-to-end binary classification pipeline to predict whether Airbnb listings belong to high- or low-price categories using property, host, availability, and location features.
+
+* Cleaned and transformed data using imputation, one-hot encoding, feature selection, and standardization
+* Built and compared Logistic Regression and multi-layer neural network models
+* Evaluated model performance using accuracy and F1 score
+* Explored how preprocessing and model choice affected classification results
 
 
 ---
